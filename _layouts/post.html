@@ -1,0 +1,27 @@
+---
+layout: default
+---
+
+<article class="post-page container">
+  <a class="back-link" href="{{ '/' | relative_url }}">← All posts</a>
+  <header class="post-header">
+    {% if page.tags %}<div class="tags">{% for tag in page.tags %}<span class="tag">{{ tag }}</span>{% endfor %}</div>{% endif %}
+    <h1>{{ page.title }}</h1>
+    <p class="post-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %d, %Y" }}</time>
+      · {{ page.content | number_of_words | divided_by: 200 | plus: 1 }} min read
+      · by {{ site.author }}
+    </p>
+  </header>
+
+  <div class="prose">{{ content }}</div>
+
+  <nav class="post-nav" aria-label="More posts">
+    {% if page.previous.url %}
+    <a class="post-nav-link" href="{{ page.previous.url | relative_url }}"><span>← Newer</span><strong>{{ page.previous.title }}</strong></a>
+    {% endif %}
+    {% if page.next.url %}
+    <a class="post-nav-link" href="{{ page.next.url | relative_url }}"><span>Older →</span><strong>{{ page.next.title }}</strong></a>
+    {% endif %}
+  </nav>
+</article>

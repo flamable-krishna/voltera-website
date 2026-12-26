@@ -1,0 +1,14 @@
+title: "Gokul's Blog"
+description: "Thoughts, projects, and things I'm learning along the way."
+author: "Gokul"
+url: "https://flamable-krishna.github.io"
+baseurl: "/voltera-website"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+exclude:
+  - README.md
+  - post-template.md

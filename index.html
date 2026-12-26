@@ -1,238 +1,43 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VOLTERA — Clean Energy &amp; Smart Power Solutions</title>
-  <meta name="description" content="Voltera delivers solar, EV charging, battery storage, and smart grid solutions for industrial and commercial sites." />
-  <link rel="stylesheet" href="styles.css" />
-</head>
-<body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Voltera home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 32 32" fill="none"><path d="M18 2 5 18h9l-1 12 14-17h-9l1-11Z" fill="currentColor"/></svg>
-        </span>
-        VOLTERA
-      </a>
-      <nav class="nav" id="nav" aria-label="Main navigation">
-        <a href="#solutions">Solutions</a>
-        <a href="#projects">Projects</a>
-        <a href="#impact">Impact</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <div class="header-actions">
-        <button class="btn btn-yellow btn-sm" type="button" data-open-quote>Get a quote</button>
-        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false">☰</button>
-      </div>
+---
+layout: default
+title: Home
+---
+
+<section class="hero">
+  <div class="container hero-inner">
+    <p class="eyebrow">Personal blog</p>
+    <h1>Notes, projects &amp; <span class="accent">things I'm learning.</span></h1>
+    <p class="lead">{{ site.description }} Here you'll find write-ups on projects, tools, and whatever I'm curious about right now.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#posts">Read the latest</a>
+      <a class="btn btn-secondary" href="https://github.com/flamable-krishna/voltera-website/new/master?filename=_posts/2026-12-27-my-new-post.md" target="_blank" rel="noopener">Write a post</a>
     </div>
-  </header>
+  </div>
+</section>
 
-  <main id="top">
-    <section class="hero">
-      <div class="hero-grid" aria-hidden="true"></div>
-      <div class="container hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="pulse"></span> CLEAN ENERGY FOR INDUSTRY</p>
-          <h1>POWER THAT <span class="yellow">MOVES</span> THE FUTURE.</h1>
-          <p class="lead">Smart power solutions built for the real world — solar, EV charging, battery storage, and grid intelligence engineered for reliable industrial performance.</p>
-          <div class="hero-actions">
-            <button class="btn btn-yellow" type="button" data-open-quote>Request a quote</button>
-            <a class="btn btn-outline" href="#solutions">Explore solutions</a>
-          </div>
-          <div class="hero-trust">
-            <span class="trust-label">TRUSTED BY</span>
-            <span>NORTHGRID</span><span>ARC INDUSTRIES</span><span>VECTRA</span>
-          </div>
-        </div>
-
-        <div class="hero-visual" aria-label="Clean energy system illustration">
-          <div class="visual-frame">
-            <div class="visual-top">
-              <span class="tag">LIVE SYSTEM</span>
-              <span class="live-dot">● Online</span>
-            </div>
-            <svg class="energy-art" viewBox="0 0 420 300" role="img" aria-label="Solar array and energy flow illustration">
-              <defs>
-                <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0%" stop-color="#3D639D"/>
-                  <stop offset="100%" stop-color="#090B09"/>
-                </linearGradient>
-                <linearGradient id="sunGlow" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0%" stop-color="#FFE200"/>
-                  <stop offset="100%" stop-color="#C5A642"/>
-                </linearGradient>
-              </defs>
-              <rect width="420" height="300" fill="url(#sky)"/>
-              <circle cx="325" cy="78" r="46" fill="url(#sunGlow)" opacity="0.95"/>
-              <circle cx="325" cy="78" r="70" fill="none" stroke="#FFE200" stroke-opacity="0.25" stroke-width="1"/>
-              <path d="M0 240 90 195l85 28 105-62 140 40v99H0Z" fill="#141915"/>
-              <g transform="translate(38 155) skewX(-18)">
-                <rect width="150" height="92" fill="#0F1512" stroke="#FFE200" stroke-opacity="0.6" stroke-width="2"/>
-                <path d="M50 0v92M100 0v92M0 46h150" stroke="#FFE200" stroke-opacity="0.35" stroke-width="1.5"/>
-              </g>
-              <g transform="translate(215 178) skewX(-18)">
-                <rect width="130" height="80" fill="#0F1512" stroke="#FFE200" stroke-opacity="0.4" stroke-width="2"/>
-                <path d="M43 0v80M87 0v80M0 40h130" stroke="#FFE200" stroke-opacity="0.25" stroke-width="1.5"/>
-              </g>
-              <path d="M210 120h36l-10 24h20l-34 44 8-30h-20l12-38Z" fill="#FFE200"/>
-            </svg>
-            <div class="visual-bottom">
-              <div><strong>2.4 GW</strong><span>Clean capacity</span></div>
-              <div><strong>99.9%</strong><span>Grid uptime</span></div>
-            </div>
-          </div>
-          <div class="floating-badge"><span>↗</span> 42% lower energy costs</div>
-        </div>
-      </div>
-    </section>
-
-    <section class="stats" aria-label="Key numbers">
-      <div class="container stats-grid">
-        <div class="stat"><strong class="counter" data-target="2.4" data-decimals="1">0</strong><span>GW installed capacity</span></div>
-        <div class="stat"><strong class="counter" data-target="180" data-suffix="+">0</strong><span>Industrial sites powered</span></div>
-        <div class="stat"><strong class="counter" data-target="99.9" data-decimals="1" data-suffix="%">0</strong><span>System uptime</span></div>
-        <div class="stat"><strong class="counter" data-target="42" data-suffix="%">0</strong><span>Average CO₂ reduction</span></div>
-      </div>
-    </section>
-
-    <section class="section light" id="solutions">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow dark">WHAT WE DO</p>
-          <h2>SMART ENERGY,<br />BUILT TO SCALE.</h2>
-          <p class="section-lead">From generation to storage to charging, we design and deliver complete power ecosystems for factories, fleets, and commercial facilities.</p>
-        </div>
-        <div class="cards">
-          <article class="card reveal">
-            <div class="card-top"><span class="card-num">01</span><span class="icon" aria-hidden="true">☀</span></div>
-            <h3>Solar &amp; Renewables</h3>
-            <p>High-efficiency rooftop and ground-mount solar arrays engineered for maximum yield and decades of reliable output.</p>
-            <a class="text-link" href="#contact">Explore →</a>
-          </article>
-          <article class="card reveal">
-            <div class="card-top"><span class="card-num">02</span><span class="icon" aria-hidden="true">⚡</span></div>
-            <h3>EV Charging</h3>
-            <p>Fleet-ready DC fast chargers and smart load management that keep electric operations moving without grid strain.</p>
-            <a class="text-link" href="#contact">Explore →</a>
-          </article>
-          <article class="card reveal">
-            <div class="card-top"><span class="card-num">03</span><span class="icon" aria-hidden="true">▣</span></div>
-            <h3>Battery Storage</h3>
-            <p>Modular battery systems that cut peak demand charges, provide backup power, and store surplus clean energy.</p>
-            <a class="text-link" href="#contact">Explore →</a>
-          </article>
-          <article class="card reveal">
-            <div class="card-top"><span class="card-num">04</span><span class="icon" aria-hidden="true">◈</span></div>
-            <h3>Smart Grid &amp; Control</h3>
-            <p>Real-time monitoring, forecasting, and automation that turn your energy data into measurable savings.</p>
-            <a class="text-link" href="#contact">Explore →</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section dark" id="projects">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">PROVEN IN THE FIELD</p>
-          <h2>REAL PROJECTS.<br /><span class="yellow">REAL RESULTS.</span></h2>
-          <p class="section-lead">A look at how industrial and commercial teams are cutting costs and emissions with Voltera.</p>
-        </div>
-        <div class="projects">
-          <article class="project reveal">
-            <div class="project-art art-solar" aria-hidden="true"><span class="art-label">SOLAR ARRAY · 12 MW</span></div>
-            <div class="project-body">
-              <span class="pill">Manufacturing</span>
-              <h3>Northgrid Plant</h3>
-              <p>12 MW rooftop solar paired with 6 MWh storage for a 24/7 production facility.</p>
-              <div class="project-metric"><strong>−38%</strong> grid energy spend</div>
-            </div>
-          </article>
-          <article class="project reveal">
-            <div class="project-art art-ev" aria-hidden="true"><span class="art-label">EV HUB · 48 CHARGERS</span></div>
-            <div class="project-body">
-              <span class="pill">Logistics</span>
-              <h3>Vectra Fleet Depot</h3>
-              <p>48 DC fast chargers with smart scheduling for an all-electric delivery fleet.</p>
-              <div class="project-metric"><strong>100%</strong> fleet uptime</div>
-            </div>
-          </article>
-          <article class="project reveal">
-            <div class="project-art art-grid" aria-hidden="true"><span class="art-label">MICROGRID · 8 MWh</span></div>
-            <div class="project-body">
-              <span class="pill">Industrial Park</span>
-              <h3>Arc Energy Campus</h3>
-              <p>On-site microgrid combining solar, storage, and live load balancing.</p>
-              <div class="project-metric"><strong>99.98%</strong> power reliability</div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section light" id="impact">
-      <div class="container impact-inner">
-        <div class="reveal">
-          <p class="eyebrow dark">WHY VOLTERA</p>
-          <h2>ENGINEERED FOR<br />THE LONG RUN.</h2>
-          <p class="section-lead">We handle everything from feasibility and permits to installation and 24/7 monitoring — one partner, end to end.</p>
-          <ul class="checklist">
-            <li>24/7 live monitoring and predictive maintenance</li>
-            <li>Performance-backed warranties up to 25 years</li>
-            <li>Transparent ROI modeling before you commit</li>
-            <li>Full compliance and grid interconnection support</li>
-          </ul>
-          <button class="btn btn-dark" type="button" data-open-quote>Start your project</button>
-        </div>
-        <div class="quote-card reveal">
-          <span class="quote-mark">“</span>
-          <blockquote>Voltera delivered our solar and storage plant on schedule, and our energy costs dropped in the very first quarter.</blockquote>
-          <div class="quote-author"><strong>Maya Chen</strong><span>Operations Director, Northgrid</span></div>
-          <div class="quote-stats"><span><strong>6 mo</strong> payback</span><span><strong>12 MW</strong> deployed</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="cta" id="contact">
-      <div class="container cta-inner reveal">
-        <div>
-          <p class="eyebrow dark">LET'S BUILD</p>
-          <h2>READY TO POWER<br />WHAT'S NEXT?</h2>
-        </div>
-        <button class="btn btn-dark btn-lg" type="button" data-open-quote>Get a free quote →</button>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-grid">
+<section class="section" id="posts">
+  <div class="container">
+    <div class="section-head">
       <div>
-        <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M18 2 5 18h9l-1 12 14-17h-9l1-11Z" fill="currentColor"/></svg></span>VOLTERA</a>
-        <p>Smart, clean power for industrial and commercial facilities.</p>
+        <h2>All posts</h2>
+        <p class="section-subtitle">A place for longer thoughts and project notes.</p>
       </div>
-      <div><h4>Explore</h4><a href="#solutions">Solutions</a><a href="#projects">Projects</a><a href="#impact">Why Voltera</a></div>
-      <div><h4>Contact</h4><a href="mailto:hello@voltera.energy">hello@voltera.energy</a><a href="#top">Book a consultation</a></div>
+      <input class="search" id="postSearch" type="search" placeholder="Search posts or tags…" aria-label="Search posts" />
     </div>
-    <div class="container footer-bottom"><span>© <span id="year"></span> Voltera Energy. All rights reserved.</span><a href="#top">Back to top ↑</a></div>
-  </footer>
 
-  <dialog class="quote-dialog" id="quoteDialog" aria-labelledby="quoteTitle">
-    <form id="quoteForm" class="quote-form">
-      <button class="dialog-close" type="button" id="closeQuote" aria-label="Close">×</button>
-      <p class="eyebrow dark">GET STARTED</p>
-      <h2 id="quoteTitle">Request a quote</h2>
-      <p class="section-lead">Tell us about your site and we'll get back with a tailored energy plan.</p>
-      <label>Name<input name="name" type="text" required placeholder="Your name" /></label>
-      <label>Email<input name="email" type="email" required placeholder="you@company.com" /></label>
-      <label>Solution<select name="solution"><option>Solar &amp; Renewables</option><option>EV Charging</option><option>Battery Storage</option><option>Smart Grid &amp; Control</option><option>Full project</option></select></label>
-      <label>Project details<textarea name="details" rows="3" placeholder="Facility size, location, goals..."></textarea></label>
-      <button class="btn btn-yellow" type="submit">Send request</button>
-      <p class="form-status" id="formStatus" role="status"></p>
-    </form>
-  </dialog>
-
-  <script src="script.js"></script>
-</body>
-</html>
+    <div class="posts-grid" id="postsGrid">
+      {% for post in site.posts %}
+      <article class="post-card" data-search="{{ post.title | downcase }} {{ post.excerpt | strip_html | downcase }} {% for tag in post.tags %}{{ tag | downcase }} {% endfor %}">
+        {% if post.tags %}<div class="tags">{% for tag in post.tags %}<span class="tag">{{ tag }}</span>{% endfor %}</div>{% endif %}
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+        <p class="excerpt">{{ post.excerpt | strip_html | truncate: 170 }}</p>
+        <div class="card-meta">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d, %Y" }}</time>
+          <span>{{ post.content | number_of_words | divided_by: 200 | plus: 1 }} min read</span>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    <p class="empty-state" id="emptyState" hidden>No posts match your search.</p>
+  </div>
+</section>
