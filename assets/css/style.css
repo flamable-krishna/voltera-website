@@ -82,6 +82,14 @@ h1 { font-size: clamp(2.3rem, 5.5vw, 3.8rem); margin-bottom: 1.25rem; }
 .lead { color: var(--muted); font-size: 1.1rem; max-width: 58ch; margin-bottom: 2rem; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
 
+/* About strip */
+.about-strip { padding: 0 0 3.5rem; }
+.about-heading { font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: 1.5rem; }
+.cards { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 1.5rem 1.75rem; box-shadow: var(--shadow); }
+.card h3 { font-size: 1.05rem; margin-bottom: 0.5rem; }
+.card p { color: var(--muted); font-size: 0.94rem; }
+
 /* Posts */
 .section { padding: 2rem 0 5rem; }
 .section-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 2rem; }

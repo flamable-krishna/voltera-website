@@ -5,12 +5,32 @@ title: Home
 
 <section class="hero">
   <div class="container hero-inner">
-    <p class="eyebrow">Personal blog</p>
+    <p class="eyebrow">Hi, I'm {{ site.author }} · Student</p>
     <h1>Notes, projects &amp; <span class="accent">things I'm learning.</span></h1>
-    <p class="lead">{{ site.description }} Here you'll find write-ups on projects, tools, and whatever I'm curious about right now.</p>
+    <p class="lead">{{ site.bio }} Here you'll find write-ups on my studies, projects, tools, and whatever I'm curious about right now.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="#posts">Read the latest</a>
-      <a class="btn btn-secondary" href="https://github.com/flamable-krishna/voltera-website/new/master?filename=_posts/2026-12-27-my-new-post.md" target="_blank" rel="noopener">Write a post</a>
+      <a class="btn btn-secondary" href="{{ '/about.html' | relative_url }}">More about me</a>
+    </div>
+  </div>
+</section>
+
+<section class="about-strip">
+  <div class="container">
+    <h2 class="about-heading">A little about me</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Curious by nature</h3>
+        <p>As a student, I like digging into how things work and picking up new skills for the joy of understanding them.</p>
+      </div>
+      <div class="card">
+        <h3>Learning by building</h3>
+        <p>I learn best by making things — clean websites, small tools, and practical projects that solve real problems.</p>
+      </div>
+      <div class="card">
+        <h3>Sharing the journey</h3>
+        <p>This blog is my notebook: a place to record what I figure out, the mistakes I make, and the lessons that stick.</p>
+      </div>
     </div>
   </div>
 </section>
