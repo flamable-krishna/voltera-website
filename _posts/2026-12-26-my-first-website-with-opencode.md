@@ -1,6 +1,6 @@
 ---
 title: "How I Built My First Website with OpenCode"
-date: 2026-12-27 10:00:00 +00:00
+date: 2026-12-26 14:00:00 +00:00
 tags: [first-post, websites, daily-update]
 ---
 
